@@ -1,0 +1,7 @@
+{
+  "name": "VocalAI - Personal Singing Coach",
+  "description": "A real-time AI vocal coach that helps you practice singing, warm-ups, and pitch control using advanced audio interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
